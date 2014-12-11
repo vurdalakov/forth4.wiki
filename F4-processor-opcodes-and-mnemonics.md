@@ -1,5 +1,3 @@
-# F4 processor opcodes and mnemonics
-
 | Opcode | Mnemonic | Name | Syntax | Example |
 | ------ | -------- | ---- | ------ | ------- |
 | 0 | NOP | No operation | NOP | NOP |
