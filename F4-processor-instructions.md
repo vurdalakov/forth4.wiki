@@ -1,5 +1,3 @@
-# F4 processor instructions
-
 ## General instructions
 
 ##### NOP (0) No operation
