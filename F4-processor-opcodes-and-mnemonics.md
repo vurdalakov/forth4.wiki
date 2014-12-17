@@ -4,10 +4,10 @@
 | 1 | HLT | Halt | `HLT` | |
 | 2 | JMP | Jump | `JMP <label|offset>` | Relative offset |
 | 3 | JMZ | Jump if zero | `JMZ <label|offset>` | Relative offset |
-| 4 | PUT | Put | `PUT <reg> <value>` | R0 = value |
+| 4 | PUT | Put | `PUT <reg> <value>` | reg = value |
 | 5 | INC | Increment | `INC <reg>` | reg++ |
 | 6 | DEC | Decrement | `DEC <reg>` | reg-- |
-| 7 | OUT | Output | `OUT <reg> <port>` | port >> R0 |
+| 7 | OUT | Output | `OUT <reg> <port>` | reg -> port |
 | 8 | LOD | Load | `LOD <reg1> <reg2>` | reg1 = (reg2) |
 | 9 | MOV | Move | `MOV <reg1> <reg2>` | reg1 = reg2 |
 | 10 | AND | And | `AND <reg1> <reg2>` | reg1 = reg1 & reg2 |
