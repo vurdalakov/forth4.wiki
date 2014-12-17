@@ -12,6 +12,8 @@
 
 ##### LOD (8) Load
 
+##### STO (20) Store
+
 ##### MOV (9) Move
 
 ##### PSH (16) Push
