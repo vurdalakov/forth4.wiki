@@ -20,3 +20,4 @@
 | 17 | POP | Pop | `POP <reg>` | `POP R1` |
 | 18 | CALL | Call | `CALL <label>` | `CALL printstr` |
 | 19 | RET | Return | `RET` | `RET` |
+| 20 | STO | Store | `STO <reg1> <reg2>` | `STO R0 R1` |
