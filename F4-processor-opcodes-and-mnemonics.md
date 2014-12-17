@@ -2,9 +2,9 @@
 | ------ | -------- | ---- | ------ | ------- |
 | 0 | NOP | No operation | `NOP` | |
 | 1 | HLT | Halt | `HLT` | |
-| 2 | JMP | Jump | `JMP <label|offset>` | Relative offset |
-| 3 | JMZ | Jump if zero | `JMZ <label|offset>` | Relative offset |
-| 4 | PUT | Put | `PUT <reg> <value>` | reg = value |
+| 2 | JMP | Jump | `JMP <label|offset>` | Absolute address |
+| 3 | JMZ | Jump if zero | `JMZ <label|offset>` | Absolute address |
+| 4 | PUT | Put | `PUT <reg> <value|label>` | reg = value |
 | 5 | INC | Increment | `INC <reg>` | reg++ |
 | 6 | DEC | Decrement | `DEC <reg>` | reg-- |
 | 7 | OUT | Output | `OUT <reg> <port>` | reg -> port |
@@ -18,6 +18,6 @@
 | 15 | SHR | Shift right | `SHR <reg> <value>` | reg >> value |
 | 16 | PSH | Push | `PUSH <reg>` | hardware stack |
 | 17 | POP | Pop | `POP <reg>` | hardware stack |
-| 18 | CALL | Call | `CALL <label>` | |
+| 18 | CLL | Call | `CALL <reg>` | IP = reg |
 | 19 | RET | Return | `RET` | |
 | 20 | STO | Store | `STO <reg1> <reg2>` | (reg2) = reg1 |
