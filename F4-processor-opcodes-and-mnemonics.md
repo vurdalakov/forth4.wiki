@@ -11,7 +11,7 @@
 | 8 | LOD | Load | `LOD <reg1> <reg2>` | reg1 = (reg2) |
 | 9 | MOV | Move | `MOV <reg1> <reg2>` | reg1 = reg2 |
 | 10 | AND | And | `AND <reg1> <reg2>` | reg1 = reg1 & reg2 |
-| 11 | OR | Or | `OR <reg1> <reg2>` | reg1 = reg1 || reg2 |
+| 11 | OR | Or | `OR <reg1> <reg2>` | reg1 = reg1 &#124; reg2 |
 | 12 | XOR | Xor | `XOR <reg1> <reg2>` | reg1 = reg1 ^ reg2 |
 | 13 | NOT | Not | `NOT <reg>` | reg = ~reg |
 | 14 | SHL | Shift left | `SHL <reg> <value>` | reg << value |
