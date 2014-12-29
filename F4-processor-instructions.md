@@ -54,6 +54,10 @@ Shift the bits right, padding the resulting empty bit positions with zeros.
 
 ##### NEG (22) Negate
 
+##### MUL (23) Multiply
+
+##### DIV (24) Divide
+
 ## Control flow instructions
 
 ##### CALL (18) Call
