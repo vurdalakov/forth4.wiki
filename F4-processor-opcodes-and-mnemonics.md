@@ -14,8 +14,8 @@
 | 11 | OR | Or | `OR <reg1> <reg2>` | reg1 = reg1 &#124; reg2 |
 | 12 | XOR | Xor | `XOR <reg1> <reg2>` | reg1 = reg1 ^ reg2 |
 | 13 | NOT | Not | `NOT <reg>` | reg = ~reg |
-| 14 | SHL | Shift left | `SHL <reg> <value>` | reg << value |
-| 15 | SHR | Shift right | `SHR <reg> <value>` | reg >> value |
+| 14 | SHL | Shift left | `SHL <reg1> <reg2>` | reg1 = reg1 << reg2 |
+| 15 | SHR | Shift right | `SHR <reg1> <reg2>` | reg1 = reg1 >> reg2 |
 | 16 | PSH | Push | `PUSH <reg>` | hardware stack |
 | 17 | POP | Pop | `POP <reg>` | hardware stack |
 | 18 | CLL | Call | `CALL <reg>` | IP = reg |
