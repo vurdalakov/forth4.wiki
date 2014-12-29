@@ -50,6 +50,10 @@ Shift the bits left, padding the resulting empty bit positions with zeros.
 
 Shift the bits right, padding the resulting empty bit positions with zeros.
 
+##### ADD (21) Add
+
+##### NEG (22) Negate
+
 ## Control flow instructions
 
 ##### CALL (18) Call
