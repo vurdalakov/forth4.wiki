@@ -24,4 +24,4 @@
 | 21 | ADD | Add | `ADD <reg1> <reg2>` | reg1 = reg1 + reg2 |
 | 22 | NEG | Negate | `NEG <reg>` | reg = -reg |
 | 23 | MUL | Multiply | `MUL <reg1> <reg2>` | reg1 = reg1 * reg2 |
-| 24 | DIV | Divide | `DIV <reg1> <reg2>` | reg1 = reg1 / reg2<br />reg2 %= reg1 % reg2 |
+| 24 | DIV | Divide | `DIV <reg1> <reg2>` | reg1 = reg1 / reg2<br />reg2 = reg1 % reg2 |
