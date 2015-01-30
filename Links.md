@@ -13,3 +13,7 @@
 
 * [Code examples](http://rosettacode.org/wiki/Category:Forth) on [Rosetta Code](http://rosettacode.org/wiki/Rosetta_Code)
 * [The Forth Programming Webring](http://zforth.com/)
+
+### Resources in Russian
+
+* [Forth Forum](http://fforum.winglion.ru/)
