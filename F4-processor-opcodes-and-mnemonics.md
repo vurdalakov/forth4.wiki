@@ -2,8 +2,8 @@
 | ------ | -------- | ---- | ------ | ------- |
 | 0 | NOP | No operation | `NOP` | |
 | 1 | HLT | Halt | `HLT` | |
-| 2 | JMP | Jump | `JMP <label|offset>` | Absolute address |
-| 3 | JMZ | Jump if zero | `JMZ <label|offset>` | Absolute address |
+| 2 | JMP | Jump | `JMP <reg>` | Absolute address |
+| 3 | JMZ | Jump if zero | `JMZ <reg1> <reg2>` | Absolute address (if 0==reg1) |
 | 4 | PUT | Put | `PUT <reg> <value|label>` | reg = value |
 | 5 | INC | Increment | `INC <reg>` | reg++ |
 | 6 | DEC | Decrement | `DEC <reg>` | reg-- |
