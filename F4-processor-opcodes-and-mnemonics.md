@@ -7,7 +7,7 @@
 | 4 | PUT | Put | `PUT <reg> <value|label>` | reg = value |
 | 5 | INC | Increment | `INC <reg>` | reg++ |
 | 6 | DEC | Decrement | `DEC <reg>` | reg-- |
-| 7 | OUT | Output | `OUT <port> <reg>` | reg -> port |
+| 7 | OUT | Output | `OUT <reg1> <reg2>` | reg2 -> port/reg1 |
 | 8 | LOD | Load | `LOD <reg1> <reg2>` | reg1 = (reg2) |
 | 9 | MOV | Move | `MOV <reg1> <reg2>` | reg1 = reg2 |
 | 10 | AND | And | `AND <reg1> <reg2>` | reg1 = reg1 & reg2 |
