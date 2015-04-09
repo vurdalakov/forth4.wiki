@@ -20,7 +20,7 @@
 | 17 | POP | Pop | `POP <reg>` | hardware stack |
 | 18 | CLL | Call | `CALL <reg>` | IP = reg |
 | 19 | RET | Return | `RET` | |
-| 20 | STO | Store | `STO <reg1> <reg2>` | (reg2) = reg1 |
+| 20 | STO | Store | `STO <reg1> <reg2>` | (reg1) = reg2 |
 | 21 | ADD | Add | `ADD <reg1> <reg2>` | reg1 = reg1 + reg2 |
 | 22 | NEG | Negate | `NEG <reg>` | reg = -reg |
 | 23 | MUL | Multiply | `MUL <reg1> <reg2>` | reg1 = reg1 * reg2 |
