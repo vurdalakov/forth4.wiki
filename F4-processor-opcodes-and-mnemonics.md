@@ -2,8 +2,8 @@
 | ------ | -------- | ---- | ------ | ------- |
 | 0 | NOP | No operation | `NOP` | |
 | 1 | HLT | Halt | `HLT` | |
-| 2 | JMP | Jump | `JMP <reg>` | Absolute address |
-| 3 | JMZ | Jump if zero | `JMZ <reg1> <reg2>` | Absolute address (reg1), if 0 == reg2 |
+| 2 | JMP | Jump | `JMP <reg>` | Relative address |
+| 3 | JMZ | Jump if zero | `JMZ <reg1> <reg2>` | Relative address (reg1), if 0 == reg2 |
 | 4 | PUT | Put | `PUT <reg> <value|label>` | reg = value |
 | 5 | INC | Increment | `INC <reg>` | reg++ |
 | 6 | DEC | Decrement | `DEC <reg>` | reg-- |
@@ -25,3 +25,5 @@
 | 22 | NEG | Negate | `NEG <reg>` | reg = -reg |
 | 23 | MUL | Multiply | `MUL <reg1> <reg2>` | reg1 = reg1 * reg2 |
 | 24 | DIV | Divide | `DIV <reg1> <reg2>` | reg1 = reg1 / reg2<br />reg2 = reg1 % reg2 |
+| 25 | GTO | Go to | `GTO <reg>` | Absolute address |
+| 26 | GTZ | Go to if zero | `GTZ <reg1> <reg2>` | Absolute address (reg1), if 0 == reg2 |
