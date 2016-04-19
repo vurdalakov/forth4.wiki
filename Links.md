@@ -4,6 +4,7 @@
 * [Forth Lessons](http://wiki.laptop.org/go/Forth_Lessons)
 * [A sometimes minimal FORTH compiler and tutorial for Linux / i386 systems](https://code.google.com/p/subtle-stack/)
 * [Thinking Forth](http://thinking-forth.sourceforge.net/) by Leo Brodie
+* [Moving Forth](http://www.bradrodriguez.com/papers/) and other papers by Bradford J. Rodriguez
 
 ### Standards
 
